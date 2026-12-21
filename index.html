@@ -561,13 +561,39 @@ form.f input:focus,form.f select:focus,form.f textarea:focus{border-color:var(--
 </section>
 
 <!-- ============ EĞİTİMLERİM ============ -->
-<style>.soon{max-width:760px}.soon p{font-size:18px;color:#e2e2e2}.soon .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}</style>
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:end}
+.edu img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
+.edu .k{font-size:14px;color:var(--rose);letter-spacing:.04em}
+.edu h2{font:300 clamp(42px,5.4vw,72px)/1.02 "Cormorant Garamond",serif;margin:.15em 0 .3em}
+.edu .lead3{font:italic 400 clamp(22px,2.4vw,30px)/1.35 "Cormorant Garamond",serif;color:#fff;margin:0}
+.edu-body{max-width:760px;margin:clamp(36px,5vw,64px) auto 0;font-size:18px;line-height:1.8}
+.edu-body p{max-width:none;color:#e2e2e2}
+.edu-body .pull2{font:italic 400 clamp(24px,2.8vw,32px)/1.35 "Cormorant Garamond",serif;color:#fff;border-left:1px solid var(--rose);padding-left:20px;margin:1.5em 0}
+.edu-body .sig2{font:italic 400 24px "Cormorant Garamond",serif;color:var(--rose);margin-top:1.4em}
+.edu-body .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+@media(max-width:820px){.edu{grid-template-columns:1fr}}
+.soon{max-width:760px}.soon p{font-size:18px;color:#e2e2e2}.soon .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}</style>
 <section class="page" id="p-egitimlerim">
  <div class="ptop"><svg class="torn" data-torn viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"></svg><div class="wrap"><span class="k">Eğitimlerim</span><h1>Bilgiyi gelecek nesillere aktarmak</h1></div></div>
- <div class="sect"><div class="wrap soon">
-  <p>Eğitim programlarım ve tarihleri çok yakında bu sayfada yer alacak.</p>
-  <p>Eğitimler hakkında bilgi almak ve haberdar olmak için bana WhatsApp’tan yazabilirsiniz.</p>
-  <div class="acts"><a class="btn wa" data-wamsg="Merhaba Havva Hanım, eğitimleriniz hakkında bilgi almak istiyorum." href="#iletisim">Eğitimler İçin Bilgi Al</a><a class="btn ghost" href="#kagittan-tene">Kâğıttan Tene’yi Keşfet</a></div>
+ <div class="sect"><div class="wrap">
+  <article class="edu">
+   <img src="img/egitim-kas.jpg" alt="Havva Kaya, öğrencilerine tuval üzerinde yüz oranlarını anlatırken" loading="lazy">
+   <div>
+    <span class="k">Altın Oran Kaş Tasarımı Eğitimi</span>
+    <h2>Çizginin Mimarisi</h2>
+    <p class="lead3">Bir kaşı tasarlamadan önce, ait olduğu yüzün bilinmesi gerekir.</p>
+   </div>
+  </article>
+  <div class="edu-body">
+   <p>İnsan yüzü; kemik yapısı, kas hareketleri, geometrik oranları, doğal asimetrileri ve mimikleriyle kendine özgü bir bütündür. Kaş ise bu bütünün karakterini ortaya çıkaran en güçlü çizgilerden biridir.</p>
+   <p>Bu eğitimde altın oran, yalnızca uygulanan bir ölçüm yöntemi olarak değil; anatomi, estetik ve sanat arasındaki ilişkinin anlaşılmasına yardımcı olan bir tasarım rehberi olarak ele alınır.</p>
+   <p class="pull2">Amacımız her yüze aynı kaşı çizmek değil, o yüzün kendi karakterine ait çizgiyi keşfetmektir.</p>
+   <p>Rönesans’ın anatomik inceleme anlayışından ve sistematik çizim disiplininden ilham alan eğitim programımda; yüzü okumayı, oranları yorumlamayı, çizgiye hâkim olmayı ve kişiye özel kaş tasarımları oluşturmayı öğretiyorum.</p>
+   <p>Çalışmalarımız kâğıt üzerinde başlar, yüz üzerinde uygulamayla bütünleşir.</p>
+   <p class="sig2">Havva Kaya</p>
+   <div class="acts"><a class="btn" data-wamsg="Merhaba Havva Hanım, Altın Oran Kaş Tasarımı Eğitimi hakkında bilgi almak istiyorum." href="#iletisim">Eğitim İçin Bilgi Al</a><a class="btn ghost" href="#kagittan-tene">Kâğıttan Tene’yi Keşfet</a></div>
+  </div>
  </div></div>
 </section>
 
