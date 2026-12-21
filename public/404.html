@@ -1133,12 +1133,11 @@ async function api(path,body){
 }
 $('#admOpen').addEventListener('click',()=>{
   const side=$('#side');if(side){side.classList.remove('on');$('#veil')&&$('#veil').classList.remove('on')}
-  if(!LIVE){$('#hkLoginInfo').innerHTML='Yönetim paneli canlı sitede çalışır: <a href="https://havva-kaya-beauty.netlify.app/" target="_blank" rel="noopener" style="color:#fff">havva-kaya-beauty.netlify.app</a>. Bu önizlemede kaydetme yapılamaz.';}
   $('#hkLoginErr').textContent='';$('#hkPw').value='';modal(login,true);
 });
 $('#hkLoginForm').addEventListener('submit',async e=>{
   e.preventDefault();const pw=$('#hkPw').value;const err=$('#hkLoginErr');err.textContent='';
-  if(!LIVE){err.textContent='Bu önizlemede giriş yapılamaz. Lütfen canlı siteyi kullanın.';return}
+  if(!LIVE){err.textContent='Giriş şu anda yapılamıyor.';return}
   $('#hkLoginBtn').disabled=true;
   try{await api('login',{password:pw});PW=pw;try{sessionStorage.setItem('hkpw',pw)}catch(x){}modal(login,false);startAdmin()}
   catch(x){err.textContent=x.status==401?'Şifre hatalı.':'Bağlantı hatası, tekrar deneyin.'}
